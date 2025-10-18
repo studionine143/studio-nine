@@ -1,0 +1,21 @@
+:root{--max:1100px}
+*{box-sizing:border-box}
+body{font-family:'Poppins',system-ui,sans-serif;margin:0;color:#222;line-height:1.6;background:#f7f7f7}
+.container{max-width:var(--max);margin:0 auto;padding:18px}
+.site-header{background:#111;color:#fff;padding:14px 0}
+.logo{margin:0;font-size:22px;font-weight:600}
+.nav a{color:#ccc;text-decoration:none;margin-left:12px;font-size:15px}
+.nav a:hover{color:#fff}
+.hero{background:#fff;padding:70px 0;text-align:center;border-bottom:1px solid #eee}
+.hero h2{margin:0 0 10px;font-size:32px}
+.btn{display:inline-block;margin-top:15px;padding:12px 24px;border-radius:8px;text-decoration:none;background:#111;color:#fff;font-weight:500}
+.section{background:#fff;margin-top:18px;padding:24px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+.cards{display:flex;gap:15px;flex-wrap:wrap}
+.card{flex:1;min-width:230px;background:#fafafa;padding:16px;border:1px solid #eee;border-radius:10px;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.footer{text-align:center;margin-top:18px}
+.small{color:#777;font-size:13px;margin-top:10px}
+@media(max-width:700px){
+  .nav{display:none}
+  .cards{flex-direction:column}
+}
